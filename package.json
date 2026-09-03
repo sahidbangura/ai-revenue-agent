@@ -1,0 +1,22 @@
+{
+  "name": "revenue-agent-platform",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @rap/web",
+    "build:web": "npm run build --workspace @rap/web",
+    "lint:web": "npm run lint --workspace @rap/web",
+    "typecheck:web": "npm run typecheck --workspace @rap/web",
+    "test:web": "npm run test --workspace @rap/web",
+    "lint": "npm run lint:web",
+    "typecheck": "npm run typecheck:web",
+    "test": "npm run test:web",
+    "build": "npm run build:web"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
