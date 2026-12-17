@@ -2,6 +2,10 @@
 
 A multi-tenant backend platform for lead intake, qualification, scheduling, follow-up, and escalation, designed around explicit tenant boundaries, authorization, reliable provider workflows, and testable external integrations.
 
+## Focused backend code walkthrough
+
+For a quick look at an existing, understandable piece of this system, see the [backend request lifecycle guide](docs/backend-request-lifecycle.md). It links to FastAPI application setup, middleware, structured errors, settings, and health checks, and documents implementation limitations.
+
 ## Architecture
 
 ```
